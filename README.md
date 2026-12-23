@@ -1,56 +1,43 @@
-![0XF9O — OT Network Security & Detection Engineering](assets/v3/banner.svg)
+![Faisal — Mechanical Maintenance to OT Network Security](assets/personal/banner.svg)
 
-```text
-[SYSTEM INFO]
-user       = 0xf9o (Faisal)
-base       = Mechanical Maintenance / Oil Sector / Saudi Arabia
-focus      = OT Network Security & Detection Engineering
-building   = defensive tools for Windows, macOS and Linux
-principle  = from the plant floor to the packet
-```
+Hi, I'm Faisal.
 
-## WHOAMI
+I work in mechanical maintenance in Saudi Arabia's oil sector. Most of my day is around real equipment: pumps, valves, rotating machinery, and the kind of faults you only understand when you're standing next to the machine.
 
-```console
-$ cat /etc/identity
-```
+That work made me curious about the other side of the plant. How does a command travel from a screen to a PLC, then to the equipment? What does that traffic look like? And how would we notice if something abnormal happened?
 
-I'm Faisal, a mechanical maintenance technician in Saudi Arabia's oil sector. I work with physical equipment first: pumps, valves, rotating machinery, faults, and repairs.
+That's why I'm moving into **OT Network Security & Detection Engineering**. I'm learning industrial automation, plant networks, protocols, passive monitoring, and detection — and I'm building defensive tools along the way, starting with Windows and designed for macOS and Linux too.
 
-Now I'm taking that experience into industrial automation and OT security. I want to understand how equipment is controlled, how plant networks communicate, and how abnormal activity can be detected before it becomes an operational problem.
+I'm not presenting myself as an expert. I'm learning in public, testing in labs, and sharing the work as it gets better.
 
-I'm still learning, and I'm building in public: labs, open-source tools, and notes from the work itself.
+![The plant, the signal, and the defence](assets/personal/focus.svg)
 
-## CORE FOCUS
+### What I'm building
 
-![Core focus](assets/v3/skills.svg)
+**[Falcon-Toolkit](https://github.com/0xf9o/Falcon-Toolkit)**  
+A Go project I'm currently cleaning up and hardening: better scope controls, tests, documentation, and clearer safety boundaries.
 
-## PROJECTS
+**[OT-Security-Playbook](https://github.com/0xf9o/OT-Security-Playbook)**  
+My English/Arabic notes on ICS architecture, industrial protocols, the Purdue Model, and detection engineering.
 
-**[Falcon-Toolkit](https://github.com/0xf9o/Falcon-Toolkit)** — Go tooling for network and OT assessment. Currently being hardened: scope controls, tests, documentation, and safety boundaries.
+**[ShiftFlow](https://github.com/0xf9o/ShiftFlow)**  
+A shift-rotation planner with Arabic/English support and calendar export. Different from my OT work, but it taught me a lot about building a complete product.
 
-**[OT-Security-Playbook](https://github.com/0xf9o/OT-Security-Playbook)** — bilingual English/Arabic notes on ICS architecture, industrial protocols, the Purdue Model, and detection engineering.
+**OT PCAP Analyzer** — next  
+A desktop tool for authorized lab captures. The idea is simple: show the industrial assets, protocols, and conversations in a capture, flag suspicious control activity, and produce a report people can actually read.
 
-**[ShiftFlow](https://github.com/0xf9o/ShiftFlow)** — a shift-rotation planner with Arabic/English support and calendar export.
+### How I work
 
-**OT PCAP Analyzer** — my next build. A desktop application, starting with Windows and designed for macOS and Linux, that reads authorized lab captures and maps industrial assets, protocols, communications, and suspicious control activity.
+I like understanding things from the ground up. Equipment first, then control, then the network, then security.
 
-## SOCIAL PLATFORMS
+I also keep my testing inside isolated labs and authorized training environments. No scanning or commands against real industrial systems without written authorization and a clear scope.
 
-[![LinkedIn](assets/v3/linkedin.svg)](https://www.linkedin.com/in/faisal-alnumani)
-[![Instagram](assets/v3/instagram.svg)](https://www.instagram.com/92n_/)
-[![X](assets/v3/x.svg)](https://x.com/0xf9o)
-[![TryHackMe](assets/v3/tryhackme.svg)](https://tryhackme.com/p/Fs9)
-[![Hack The Box](assets/v3/hackthebox.svg)](https://app.hackthebox.com/users/3699309)
+### Find me
 
-## CONTACT
+[![LinkedIn](assets/personal/linkedin.svg)](https://www.linkedin.com/in/faisal-alnumani)
+[![Instagram](assets/personal/instagram.svg)](https://www.instagram.com/92n_/)
+[![X](assets/personal/x.svg)](https://x.com/0xf9o)
+[![TryHackMe](assets/personal/tryhackme.svg)](https://tryhackme.com/p/Fs9)
+[![Hack The Box](assets/personal/hackthebox.svg)](https://app.hackthebox.com/users/3699309)
 
-```console
-$ cat /etc/contact
-```
-
-- LinkedIn: [Faisal](https://www.linkedin.com/in/faisal-alnumani)
-- Instagram: [@92n_](https://www.instagram.com/92n_/)
-- X: [@0xf9o](https://x.com/0xf9o)
-
-I test only in isolated labs and authorized training environments. No scanning or commands against real industrial systems without written authorization and a clear scope.
+On Instagram I share the learning journey in Arabic. On X I post shorter notes and experiments. LinkedIn is where I keep the professional side of the work.

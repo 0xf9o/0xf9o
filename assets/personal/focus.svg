@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300">
+<rect width="1400" height="300" fill="#0d1114"/>
+<g font-family="Georgia, serif">
+<g><path d="M45 45v210" stroke="#c47a3d" stroke-width="4"/><text x="75" y="82" font-size="30" fill="#f4ead8">The plant</text><text x="75" y="132" font-family="Arial" font-size="21" fill="#aeb8bc">Pumps, valves, rotating equipment</text><text x="75" y="168" font-family="Arial" font-size="21" fill="#aeb8bc">and the faults you only learn</text><text x="75" y="204" font-family="Arial" font-size="21" fill="#aeb8bc">by standing next to the machine.</text></g>
+<g><path d="M485 45v210" stroke="#2fb3a6" stroke-width="4"/><text x="515" y="82" font-size="30" fill="#f4ead8">The signal</text><text x="515" y="132" font-family="Arial" font-size="21" fill="#aeb8bc">PLC, HMI, SCADA, industrial</text><text x="515" y="168" font-family="Arial" font-size="21" fill="#aeb8bc">networks and protocols like</text><text x="515" y="204" font-family="Arial" font-size="21" fill="#aeb8bc">Modbus and OPC UA.</text></g>
+<g><path d="M925 45v210" stroke="#c47a3d" stroke-width="4"/><text x="955" y="82" font-size="30" fill="#f4ead8">The defence</text><text x="955" y="132" font-family="Arial" font-size="21" fill="#aeb8bc">Passive monitoring, detection,</text><text x="955" y="168" font-family="Arial" font-size="21" fill="#aeb8bc">PCAP analysis and tools I build</text><text x="955" y="204" font-family="Arial" font-size="21" fill="#aeb8bc">for Windows, macOS and Linux.</text></g>
+</g></svg>
