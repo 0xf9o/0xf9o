@@ -1,4 +1,4 @@
-![Faisal — Mechanical Maintenance to OT Network Security](assets/personal/banner.svg)
+![Faisal — Mechanical Maintenance and OT Network Security](assets/personal/banner.svg)
 
 Hi, I'm Faisal.
 
