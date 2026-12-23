@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Faisal — From the Plant Floor to the Packet</title>
+  <desc id="desc">Mechanical maintenance, industrial automation, OT network security and detection engineering.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="#101318"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect x="0" y="0" width="10" height="360" fill="#7a1f2b"/>
+  <text x="64" y="82" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4" fill="#c8a15a">FAISAL · 0XF9O · SAUDI ARABIA</text>
+  <text x="62" y="150" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#f4efe6">From the Plant Floor</text>
+  <text x="62" y="214" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#f4efe6">to the Packet</text>
+  <text x="64" y="268" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b9bec7">Mechanical Maintenance · Industrial Automation</text>
+  <text x="64" y="304" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b9bec7">OT Network Security &amp; Detection Engineering</text>
+
+  <g stroke="#8b939f" stroke-width="2" fill="none">
+    <path d="M760 252 H1110"/>
+    <path d="M820 252 V190 H900 V252"/>
+    <path d="M960 252 V150 H1040 V252"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#d8dce2" text-anchor="middle">
+    <circle cx="760" cy="252" r="34" fill="#171c23" stroke="#c8a15a" stroke-width="2"/>
+    <text x="760" y="247">PLANT</text>
+    <text x="760" y="270" font-size="13" fill="#9aa2ad">equipment</text>
+
+    <rect x="862" y="218" width="76" height="68" rx="6" fill="#171c23" stroke="#a63a47" stroke-width="2"/>
+    <text x="900" y="247">PLC</text>
+    <text x="900" y="270" font-size="13" fill="#9aa2ad">control</text>
+
+    <rect x="962" y="218" width="76" height="68" rx="6" fill="#171c23" stroke="#a63a47" stroke-width="2"/>
+    <text x="1000" y="247">SCADA</text>
+    <text x="1000" y="270" font-size="13" fill="#9aa2ad">operations</text>
+
+    <circle cx="1110" cy="252" r="34" fill="#171c23" stroke="#c8a15a" stroke-width="2"/>
+    <text x="1110" y="247">DETECT</text>
+    <text x="1110" y="270" font-size="13" fill="#9aa2ad">defense</text>
+  </g>
+  <g fill="#c8a15a">
+    <circle cx="820" cy="252" r="4"/><circle cx="900" cy="190" r="4"/>
+    <circle cx="960" cy="252" r="4"/><circle cx="1040" cy="150" r="4"/>
+  </g>
+  <text x="760" y="112" font-family="Consolas, monospace" font-size="18" fill="#7f8792">sensor → controller → network → detection</text>
+</svg>
