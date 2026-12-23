@@ -1,77 +1,79 @@
-### ▌ 0x00 SYSTEM_INIT
+<div align="center">
 
-```console
-[BOOT_SEQ] INITIALIZING SECURE TERMINAL SESSION...
-[KERNEL]   OT_CYBER_PHYSICAL_CORE v4.19-SECURE
-[IDENTITY] OPERATOR : Faisal Alnumani // HANDLE: 0xf9o
-[ROLE]     OPERATIONAL TECHNOLOGY (OT) SECURITY ENGINEER
-[STATUS]   MONITORING INDUSTRIAL CONTROL NETWORKS: ACTIVE
-[SECURITY] INTEGRITY VERIFIED // SHA-256: 0xf90...SECURED
-```
+# Faisal · 0xf9o
 
-> `[MANTRA]`
-> "In IT, we protect data. In OT, we protect human life, physical assets, and operations."
+### From the Plant Floor to the Packet
 
----
+**Mechanical Maintenance → OT Network Security & Detection Engineering**
 
-### ▌ 0x01 WHOAMI
+I build defensive tools for industrial networks and document the journey from equipment and control systems to protocols, monitoring, and detection.
 
-```console
-$ cat /etc/operator/background.log
-```
+[LinkedIn](https://www.linkedin.com/in/faisal-alnumani) · [X](https://x.com/0xf9o) · [Instagram](https://www.instagram.com/92n_/) · [TryHackMe](https://tryhackme.com/p/Fs9) · [Hack The Box](https://app.hackthebox.com/users/3699309)
 
-I started my career as a **Mechanical Equipment Maintenance Technician**. I spent years on the plant floor physically dismantling, repairing, and assembling heavy industrial machinery.
-
-Today, I translate that hands-on physical experience into **OT / ICS Cybersecurity**.
-
-In IT, a system failure stops screen output. In OT, a system failure damages turbines, bursts pipes, or harms plant operators. You cannot defend what you do not physically understand. My core strength is bridging heavy mechanical engineering with cyber resilience to keep critical infrastructure running safely.
+</div>
 
 ---
 
-### ▌ 0x02 CURRENT_OPERATIONS
+## Who I am
 
-```console
-$ ps aux --filter="operator=0xf9o"
+I work in **Mechanical Maintenance in Saudi Arabia's oil sector**. My background is physical: pumps, valves, rotating equipment, failures, repairs, and the operational reality behind industrial processes.
+
+I am now building toward **OT Network Security & Detection Engineering** — the discipline that connects industrial automation, plant networks, ICS protocols, asset visibility, monitoring, and defensive tooling.
+
+> You cannot defend what you do not understand. I start with the equipment, follow the signal through the control system, and finish at the packet.
+
+```mermaid
+flowchart LR
+    A[Equipment] --> B[Sensor / Actuator]
+    B --> C[PLC / DCS / RTU]
+    C --> D[Industrial Network]
+    D --> E[HMI / SCADA / Historian]
+    E --> F[Monitoring & Detection]
+    F --> G[Defensive Tooling]
 ```
 
-- **Tool Engineering:** Developing custom security CLI and GUI tools using `Go (Golang)` and `C# .NET`.
-- **ICS Protocol Analysis:** Capturing, decoding, and parsing industrial field protocols (`Modbus TCP/RTU`, `DNP3`, `S7comm`, `EtherNet/IP`).
-- **Architecture Hardening:** Designing segmented network boundaries and firewalls aligned with the `Purdue Model (PERA)` and `IEC 62443`.
-- **Physical-Cyber Risk Analysis:** Mapping cyber attack vectors directly to mechanical failure modes in plant assets.
+## What I build
 
----
+- **OT asset visibility** from authorized lab traffic and PCAP files.
+- **Industrial protocol analysis** for Modbus, OPC UA, EtherNet/IP, and related ICS traffic.
+- **Detection engineering** for abnormal control commands, new assets, and baseline drift.
+- **Cross-platform desktop tools** — Windows first, designed for macOS and Linux.
+- **Bilingual learning resources** that explain industrial systems in Arabic with precise English terminology.
 
-### ▌ 0x03 TECHNICAL_CAPABILITIES
+## Featured work
 
-| [ ICS & OT Security ] | [ Threat & Defense ] | [ Engineering Base (AutoCAD, EPANET) ] | [ Dev & Infra (Go, C#, SQLite) ] |
-| :--- | :--- | :--- | :--- |
-| Purdue Model (PERA) | Network Segmentation | AutoCAD (P&ID Layouts) | Go (Golang) CLI Tools |
-| IEC 62443 Standards | OT Threat Modeling | EPANET (Hydraulic Models) | C# .NET GUI Applications |
-| Modbus, DNP3, S7comm | Packet Inspection (PCAP) | Mechanical Assembly & Teardown | SQLite & Embedded Storage |
-| PLC & RTU Hardening | Attack Surface Reduction | Heavy Rotating Machinery | Linux / UNIX CLI Operations |
-| SCADA / HMI Protection | Incident Response (OT) | Physical Failure Analysis | Git / Secure CI Workflows |
-| Safety Systems (SIS) | Industrial Intrusion Detection | Hydraulic & Pneumatic Systems | Bash & PowerShell Automation |
+| Project | What it is | Status |
+|---|---|---|
+| [Falcon-Toolkit](https://github.com/0xf9o/Falcon-Toolkit) | Go-based network and OT assessment tooling | Being hardened with tests, CI, safer scope controls, and evidence-based claims |
+| [OT-Security-Playbook](https://github.com/0xf9o/OT-Security-Playbook) | Bilingual English/Arabic OT security reference | Growing with labs, protocols, architecture, and detection notes |
+| [ShiftFlow](https://github.com/0xf9o/ShiftFlow) | Shift-rotation planning application | Product-building practice with tests and bilingual RTL support |
+| OT PCAP Analyzer | Desktop analyzer for industrial assets, protocols, communication maps, and suspicious control activity | In design for 2027 |
 
----
+## Current focus — 2027
 
-### ▌ 0x04 TELEMETRY_LINKS
+- Industrial networking and Wireshark/PCAP analysis
+- PLC, HMI, SCADA, Historian, and the Purdue Model
+- Modbus first, then OPC UA and EtherNet/IP
+- Passive monitoring, Zeek, Suricata, and MITRE ATT&CK for ICS
+- IEC 62443 Zones & Conduits
+- Go and Python defensive tooling with tests and reproducible labs
 
-```console
-$ netstat -tunap | grep ESTABLISHED
-```
+## How I work
 
-- **LinkedIn** : [faisal-alnumani](https://www.linkedin.com/in/faisal-alnumani)
-- **X (Twitter)** : [@0xf9o](https://x.com/0xf9o)
-- **HackTheBox** : [f9l](https://app.hackthebox.com/users/3699309?profile-top-tab=machines&ownership-period=1M&profile-bottom-tab=prolabs)
-- **TryHackMe** : [Fs9](https://tryhackme.com/p/Fs9)
+- **Evidence over claims:** code, tests, labs, reports, and official references.
+- **Safety first:** experiments only in isolated, authorized labs or training environments.
+- **No production testing:** no scanning or commands against real industrial systems without written authorization and a clear scope.
+- **Learning in public:** I document what I learn, what I build, and what I correct along the way.
 
----
+## Connect
 
-### ▌ 0x05 SYSTEM_EXIT
+- LinkedIn: [Faisal](https://www.linkedin.com/in/faisal-alnumani)
+- X: [@0xf9o](https://x.com/0xf9o)
+- Instagram: [@92n_](https://www.instagram.com/92n_/)
+- Location: Saudi Arabia
 
-```console
-[+] RUNTIME BUFFER FLUSHED
-[+] FIELD CONTROLLERS MONITORED
-[+] INDUSTRIAL ASSETS SECURED
-[+] CONNECTION TERMINATED - LOGS SECURED
-```
+<div align="center">
+
+**Still learning. Building in public. From the plant floor to the packet.**
+
+</div>
