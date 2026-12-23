@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+<pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#12352b" stroke-width="1"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" fill="#050b0d"/><rect width="1200" height="360" fill="url(#g)"/>
+<g fill="none" stroke="#19f59a" stroke-width="4">
+<path d="M28 78V28h50M1122 28h50v50M1172 282v50h-50M78 332H28v-50"/>
+</g>
+<text x="600" y="158" text-anchor="middle" font-family="Consolas, monospace" font-size="92" font-weight="700" letter-spacing="8" fill="#51ffb0" filter="url(#glow)">0XF9O</text>
+<text x="600" y="218" text-anchor="middle" font-family="Consolas, monospace" font-size="27" letter-spacing="4" fill="#22c7e8">OT NETWORK SECURITY &amp; DETECTION ENGINEERING</text>
+<path d="M150 282h300l42-34h558" fill="none" stroke="#167a9c" stroke-width="2"/>
+<circle cx="150" cy="282" r="5" fill="#22c7e8"/><circle cx="492" cy="248" r="5" fill="#19f59a"/>
+<text x="600" y="318" text-anchor="middle" font-family="Consolas, monospace" font-size="19" fill="#7d8b91">from the plant floor to the packet</text>
+</svg>
